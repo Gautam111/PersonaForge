@@ -30,6 +30,7 @@ Every campaign brief starts with a 2-week audience research phase — exporting 
 ---
 
 ## 🖥️ Screenshots
+<img width="1911" height="917" alt="Demo1" src="https://github.com/user-attachments/assets/73175de9-5916-4e78-aeef-a4d0797fb654" />
 
 > After running the pipeline you get:
 
