@@ -1,0 +1,21 @@
+date,platform,text,author,sentiment,reach,engagement,segment_hint
+2024-01-15,LinkedIn,"We spend 3 days every quarter just manually compiling reports. There has to be a better way.",user_1042,negative,4200,87,overwhelmed_ops
+2024-01-16,Twitter/X,"Our team is using 6 different tools and none of them talk to each other. The context-switching alone kills productivity.",user_2381,negative,1800,34,overwhelmed_ops
+2024-01-17,Reddit,"We've been burned before by vendors who promise the world and disappear after the contract is signed.",user_3902,negative,890,22,skeptical_director
+2024-01-18,LinkedIn,"I need to see ROI within 90 days or this gets cancelled. Full stop.",user_4711,negative,12000,245,skeptical_director
+2024-01-19,G2,"I'm not a data person but I'm being asked to own attribution. Help.",user_5023,neutral,400,8,data_curious_marketer
+2024-01-20,LinkedIn,"We're at Series A, 40 people, and I'm still doing customer research in Notion. Not sustainable.",user_6140,negative,3400,67,growth_startup_founder
+2024-01-21,LinkedIn,"Client wants a campaign brief by Thursday. Audience research phase usually takes 2 weeks minimum.",user_7253,negative,5600,112,agency_strategist
+2024-01-22,LinkedIn,"The brief is only as good as the insight underneath it. Garbage in, garbage out.",user_8361,neutral,8900,178,agency_strategist
+2024-01-23,Twitter/X,"Our agency delivers beautiful dashboards but I can't tell if any of it connects to actual pipeline.",user_9024,negative,2100,43,data_curious_marketer
+2024-01-24,Reddit,"Tried automating this with Zapier but it breaks every time someone changes a column name.",user_1183,negative,670,15,overwhelmed_ops
+2024-01-25,LinkedIn,"My biggest pain point? Getting buy-in from finance to invest in proper tooling. They see it as overhead.",user_2294,negative,6700,134,overwhelmed_ops
+2024-01-26,Quora,"What's your customer success model post-sale? That's the question no sales rep wants to answer.",user_3405,neutral,1200,28,skeptical_director
+2024-01-27,LinkedIn,"Started learning SQL on my own because I got tired of waiting on the data team for basic queries.",user_4516,positive,9800,196,data_curious_marketer
+2024-01-28,LinkedIn,"Hired our first head of marketing last month. First thing she asked for was a persona framework. I had nothing.",user_5627,negative,4500,90,growth_startup_founder
+2024-01-29,LinkedIn,"Social listening tools give me data. I still have to do all the interpretation work manually.",user_6738,negative,7200,144,agency_strategist
+2024-01-30,Twitter/X,"If I could get a first draft persona in 30 minutes, I'd use the remaining time to actually test it.",user_7849,positive,3300,66,agency_strategist
+2024-02-01,LinkedIn,"The gap between marketing vanity metrics and what the CFO cares about is where careers go to die.",user_8960,negative,15000,300,data_curious_marketer
+2024-02-02,Reddit,"Revenue is good. Retention is not. I think we're attracting the wrong customers but I can't prove it.",user_9071,negative,560,12,growth_startup_founder
+2024-02-03,LinkedIn,"We evaluated 4 vendors last year. All claimed to be AI-native. Maybe one actually was.",user_1182,negative,8900,178,skeptical_director
+2024-02-04,Slack Community,"Content without audience intelligence is just guessing with good design.",user_2293,neutral,340,7,data_curious_marketer
